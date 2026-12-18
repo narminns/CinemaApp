@@ -13,3 +13,4 @@ C:\Users\Asus\source\repos\CinemaApp\CinemaApp.BLL\obj\Debug\net10.0\CinemaApp.B
 C:\Users\Asus\source\repos\CinemaApp\CinemaApp.BLL\obj\Debug\net10.0\refint\CinemaApp.BLL.dll
 C:\Users\Asus\source\repos\CinemaApp\CinemaApp.BLL\obj\Debug\net10.0\CinemaApp.BLL.pdb
 C:\Users\Asus\source\repos\CinemaApp\CinemaApp.BLL\obj\Debug\net10.0\ref\CinemaApp.BLL.dll
+C:\Users\Asus\source\repos\CinemaApp\CinemaApp.BLL\obj\Debug\net10.0\CinemaApp.BLL.sourcelink.json

@@ -19,3 +19,6 @@ C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\obj\Debug\net10.0\refin
 C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\obj\Debug\net10.0\CinemaApp.ConsoleUI.pdb
 C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\obj\Debug\net10.0\CinemaApp.ConsoleUI.genruntimeconfig.cache
 C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\obj\Debug\net10.0\ref\CinemaApp.ConsoleUI.dll
+C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\obj\Debug\net10.0\CinemaApp.ConsoleUI.sourcelink.json
+C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\Asus\source\repos\CinemaApp\CinemaApp.ConsoleUI\bin\Debug\net10.0\Spectre.Console.Ansi.dll
