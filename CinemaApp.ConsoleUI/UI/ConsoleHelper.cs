@@ -63,6 +63,25 @@ public static class ConsoleHelper
         Console.ReadLine();
     }
 
+    // Düymə gözləyir. Gözləyərkən pəncərənin ölçüsü dəyişsə null qaytarır
+    // (çağıran tərəf ekranı yenidən çəkməlidir).
+    public static ConsoleKeyInfo? ReadKeyOrResize()
+    {
+        int width = Console.WindowWidth;
+        int height = Console.WindowHeight;
+
+        while (true)
+        {
+            if (Console.KeyAvailable)
+                return Console.ReadKey(true);
+
+            if (Console.WindowWidth != width || Console.WindowHeight != height)
+                return null;
+
+            Thread.Sleep(50);
+        }
+    }
+
     // Esc basılsa CancelledException atır, Enter basılsa yazılan mətni qaytarır
     private static string ReadLineOrCancel()
     {

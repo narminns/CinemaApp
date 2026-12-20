@@ -67,8 +67,15 @@ public class CinemaUi(
                     totalRevenue,
                     nextSession);
 
-                var keyInfo = Console.ReadKey(true);
-                switch (keyInfo.Key)
+                var pressed = ConsoleHelper.ReadKeyOrResize();
+                if (pressed is null)
+                {
+                    // pəncərənin ölçüsü dəyişdi: təmizlə və yenidən çək
+                    AnsiConsole.Clear();
+                    continue;
+                }
+
+                switch (pressed.Value.Key)
                 {
                     case ConsoleKey.UpArrow:
                         selected = (selected - 1 + options.Length) % options.Length;
@@ -179,7 +186,7 @@ public class CinemaUi(
             Title = ConsoleHelper.ReadText("Ad: "),
             Genre = ConsoleHelper.ReadText("Janr: "),
             DurationMinutes = ConsoleHelper.ReadInt("Müddət (dəqiqə): "),
-            AgeLimit = ConsoleHelper.ReadInt("Yaş həddi (3, 6, 12, 16, 18): ")
+            AgeLimit = ConsoleHelper.ReadInt("Yaş həddi (0, 6, 12, 16, 18): ")
         };
         movieService.Add(dto);
         ConsoleHelper.ShowSuccess($"Film əlavə olundu: #{dto.Id} {dto.Title}");
@@ -196,7 +203,7 @@ public class CinemaUi(
         dto.Title = ConsoleHelper.ReadText("Yeni ad: ");
         dto.Genre = ConsoleHelper.ReadText("Yeni janr: ");
         dto.DurationMinutes = ConsoleHelper.ReadInt("Yeni müddət (dəq): ");
-        dto.AgeLimit = ConsoleHelper.ReadInt("Yeni yaş həddi (3, 6, 12, 16, 18): ");
+        dto.AgeLimit = ConsoleHelper.ReadInt("Yeni yaş həddi (0, 6, 12, 16, 18): ");
         movieService.Update(dto);
         ConsoleHelper.ShowSuccess("Film yeniləndi.");
     }
@@ -324,8 +331,15 @@ public class CinemaUi(
                 CinemaRenderer.DrawSeatPicker(session, taken, selected, row, seat, selectable, message);
                 message = "";
 
-                var key = Console.ReadKey(true);
-                switch (key.Key)
+                var pressed = ConsoleHelper.ReadKeyOrResize();
+                if (pressed is null)
+                {
+                    // pəncərənin ölçüsü dəyişdi: təmizlə və yenidən çək
+                    AnsiConsole.Clear();
+                    continue;
+                }
+
+                switch (pressed.Value.Key)
                 {
                     case ConsoleKey.LeftArrow:
                         if (seat > 1) seat--;

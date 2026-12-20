@@ -79,8 +79,8 @@ public class MovieService
         if (dto.DurationMinutes < 30 || dto.DurationMinutes > 300) // Q2
             throw new ArgumentException("Müddət 30 ilə 300 dəqiqə arasında olmalıdır");
 
-        if (!AllowedAges.Contains(dto.AgeLimit)) // Q3
-            throw new ArgumentException("Yaş həddi 0, 6, 12, 16 və ya 18 olmalıdır");
+        if (dto.AgeLimit < 0 || dto.AgeLimit > 18) // Q3
+            throw new ArgumentException("Yaş həddi 0 ilə 18 arasında olmalıdır");
     }
 
     private static MovieDto ToDto(Movie m) => new()
